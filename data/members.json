@@ -4373,5 +4373,30 @@
         "memberCount": 35
       }
     }
+  },
+  {
+    "date": "2026-12-21",
+    "groups": {
+      "4929233": {
+        "name": "Μilitary Police Corps",
+        "memberCount": 819
+      },
+      "7076400": {
+        "name": "14th Battalion",
+        "memberCount": 300
+      },
+      "8124498": {
+        "name": "5O3rd Battalion",
+        "memberCount": 388
+      },
+      "15531002": {
+        "name": "Judge Advocate Generals Corpᅠᅠᅠᅠᅠᅠ",
+        "memberCount": 83
+      },
+      "33438975": {
+        "name": "СriminaI Investigation Division",
+        "memberCount": 35
+      }
+    }
   }
 ]
